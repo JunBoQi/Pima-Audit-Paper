@@ -1,5 +1,11 @@
 # Preprocessing choices dominate reported performance on the Pima diabetes benchmark
 
+**Author.** Junbo Qi, College of Art and Information Engineering, Dalian Polytechnic University,
+Dalian, China. ORCID [0009-0007-0428-5954](https://orcid.org/0009-0007-0428-5954) · carter_2025@qq.com
+
+> ORCID is the authoritative identifier for this author; the romanised name is not unique.
+> Work published under a different ORCID is not part of this record.
+
 A reproducibility audit of a workflow of the kind routinely produced with WEKA. The
 claim is narrow and checkable: **a single preprocessing option changes the reported
 AUC more than the choice of classifier does.**
